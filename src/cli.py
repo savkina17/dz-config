@@ -15,6 +15,7 @@ from .converter import to_json
 
 
 def build_arg_parser() -> argparse.ArgumentParser:
+    """Создаёт и настраивает парсер аргументов командной строки."""
     parser = argparse.ArgumentParser(
         prog="config-lang",
         description=(
@@ -46,6 +47,7 @@ def build_arg_parser() -> argparse.ArgumentParser:
 
 
 def main(argv: list[str] | None = None) -> int:
+    """Главная функция запуска CLI-инструмента."""
     args = build_arg_parser().parse_args(argv)
 
     input_path = Path(args.input)
@@ -72,7 +74,8 @@ def main(argv: list[str] | None = None) -> int:
     except ParseError as e:
         print(str(e), file=sys.stderr)
         return 2
-    except Exception as e:  # noqa: BLE001
+    except Exception as e:
+        """Ловим все остальные непредвиденные ошибки."""
         print(f"Внутренняя ошибка: {e}", file=sys.stderr)
         return 3
 
