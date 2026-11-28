@@ -61,7 +61,7 @@ b = 20.0
 
 def test_postfix_add():
     """Тестирует постфиксную операцию сложения."""
-    assert evaluate(".{1.5 2.5 +}.") == 4.0
+    assert evaluate(".{1.5 2.5 +}.") == NUM_4
 
 
 def test_postfix_sqrt():

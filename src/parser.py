@@ -12,6 +12,7 @@ from lark import Lark, Transformer, Token
 from lark.exceptions import LarkError, UnexpectedInput
 
 
+# Грамматика (оставляем как есть, там нужны заглавные буквы)
 GRAMMAR = r"""
 start: (const_decl | value)*
 
@@ -32,9 +33,9 @@ eval_expr: ".{" postfix_item+ "}."
 
 number: SIGNED_FLOAT
 
-OP_PLUS: "+"  # noqa: N816
-OP_SQRT: "sqrt"  # noqa: N816
-NAME: /[a-zA-Z][a-zA-Z0-9]*/  # noqa: N816
+OP_PLUS: "+"
+OP_SQRT: "sqrt"
+NAME: /[a-zA-Z][a-zA-Z0-9]*/
 SIGNED_FLOAT: /[+-]?\d+\.\d+/
 
 COMMENT_SINGLE: /\\[^\n]*/
@@ -54,15 +55,15 @@ class ConfigTransformer(Transformer):
         """Преобразует токен числа в float."""
         return float(items[0])
 
-    def NAME(self, token: Token) -> str:  # noqa: N802
+    def name(self, token: Token) -> str:
         """Преобразует токен имени в строку."""
         return str(token)
 
-    def OP_PLUS(self, _token: Token) -> str:  # noqa: N802
+    def op_plus(self, _token: Token) -> str:
         """Возвращает строковое представление плюса."""
         return "+"
 
-    def OP_SQRT(self, _token: Token) -> str:  # noqa: N802
+    def op_sqrt(self, _token: Token) -> str:
         """Возвращает строковое представление sqrt."""
         return "sqrt"
 
