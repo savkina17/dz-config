@@ -5,7 +5,6 @@ from pathlib import Path
 
 from src.cli import main
 
-"""Константы для избежания магических чисел (правило М1)"""
 EXPECTED_RESULT = [2.0, 4.0]
 EXIT_SUCCESS = 0
 EXIT_FILE_ERROR = 1

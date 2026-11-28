@@ -4,7 +4,7 @@ import pytest
 
 from src.parser import parse, ParseError
 
-"""Константы для избежания магических чисел (правило М1)"""
+
 NUM_PI = 3.14
 NUM_NEG_2_5 = -2.5
 NUM_0_1 = 0.1

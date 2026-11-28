@@ -5,7 +5,6 @@ import pytest
 from src.parser import parse, ParseError
 from src.evaluator import Evaluator
 
-"""Константы для избежания магических чисел (правило М1)."""
 NUM_5 = 5.0
 NUM_1 = 1.0
 NUM_2_5 = 2.5
