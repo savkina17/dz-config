@@ -5,7 +5,7 @@ import pytest
 from src.parser import parse, ParseError
 from src.evaluator import Evaluator
 
-# Константы для избежания магических чисел (правило М1)
+"""Константы для избежания магических чисел (правило М1)."""
 NUM_5 = 5.0
 NUM_1 = 1.0
 NUM_2_5 = 2.5
@@ -19,6 +19,7 @@ NUM_9 = 9.0
 NUM_PI = 3.14
 ARRAY_NUMBERS = [1.0, 2.5, -3.0]
 ARRAY_NESTED = [1.0, [2.0, [3.0]], 4.0]
+ARRAY_COORDS = [1.0, 2.0, 3.0]
 
 
 def evaluate(text: str):
@@ -125,4 +126,4 @@ def test_const_array_declaration():
 coords = [1.0 2.0 3.0]
 [1.0 2.0 3.0]
 """)
-    assert result == [1.0, 2.0, 3.0]
+    assert result == ARRAY_COORDS

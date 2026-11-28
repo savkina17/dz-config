@@ -12,7 +12,7 @@ from lark import Lark, Transformer, Token
 from lark.exceptions import LarkError, UnexpectedInput
 
 
-# Грамматика (оставляем как есть, там нужны заглавные буквы)
+
 GRAMMAR = r"""
 start: (const_decl | value)*
 

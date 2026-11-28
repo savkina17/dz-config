@@ -7,7 +7,7 @@ from typing import Any
 
 from .parser import ParseError
 
-# Константы для избавления от магических чисел (правило М1)
+
 MIN_ADD_ARGS = 2
 MIN_SQRT_ARGS = 1
 EXPECTED_STACK_SIZE = 1
